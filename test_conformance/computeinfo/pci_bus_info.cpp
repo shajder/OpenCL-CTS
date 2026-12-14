@@ -50,3 +50,5 @@ REGISTER_TEST(pci_bus_info)
 
     return TEST_PASS;
 }
+
+REGISTER_TEST(ab_new_subtest) { return TEST_PASS; }

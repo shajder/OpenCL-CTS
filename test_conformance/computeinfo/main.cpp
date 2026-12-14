@@ -1260,6 +1260,7 @@ int getPlatformCapabilities(cl_platform_id platform)
 
 REGISTER_TEST(computeinfo)
 {
+return TEST_FAIL;
     int err;
     int total_errors = 0;
     cl_platform_id platform;
